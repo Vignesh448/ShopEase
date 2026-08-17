@@ -1,0 +1,184 @@
+/* =========================================
+
+   GLOBAL RESET
+
+========================================= */
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+html,
+
+body,
+
+#root {
+
+  margin: 0;
+
+  padding: 0;
+
+  width: 100%;
+
+  min-height: 100%;
+
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family:
+
+    system-ui,
+
+    -apple-system,
+
+    BlinkMacSystemFont,
+
+    "Segoe UI",
+
+    Roboto,
+
+    Arial,
+
+    sans-serif;
+
+  background-color: #f8fafc;
+
+  color: #111827;
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+/* =========================================
+
+   ROOT
+
+========================================= */
+
+#root {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  margin: 0;
+
+  padding: 0;
+
+  text-align: left;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+/* =========================================
+
+   BASIC ELEMENTS
+
+========================================= */
+
+h1,
+
+h2,
+
+h3,
+
+h4,
+
+h5,
+
+h6 {
+
+  margin-top: 0;
+
+}
+
+p {
+
+  margin-top: 0;
+
+}
+
+button,
+
+input,
+
+select,
+
+textarea {
+
+  font-family: inherit;
+
+}
+
+/* =========================================
+
+   IMAGES
+
+========================================= */
+
+img {
+
+  max-width: 100%;
+
+  display: block;
+
+}
+
+/* =========================================
+
+   LINKS
+
+========================================= */
+
+a {
+
+  color: inherit;
+
+}
+
+/* =========================================
+
+   MOBILE
+
+========================================= */
+
+@media (max-width: 600px) {
+
+  html,
+
+  body,
+
+  #root {
+
+    width: 100%;
+
+    min-width: 0;
+
+  }
+
+  body {
+
+    overflow-x: hidden;
+
+  }
+
+}
+ 
